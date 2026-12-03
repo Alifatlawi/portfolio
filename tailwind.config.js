@@ -23,6 +23,17 @@ module.exports = {
         accent: "var(--accent)",
         "accent-ink": "var(--accent-ink)",
         "accent-soft": "var(--accent-soft)",
+        // Desk screens (components/workspace): one dark UI palette in both
+        // themes, like real monitors. Mirrors SCREEN in screen-textures.ts.
+        s: {
+          bg: "#16110f",
+          "bg-2": "#1f1916",
+          ink: "#f1ece8",
+          "ink-2": "#b9b0aa",
+          "ink-3": "#857b75",
+          rule: "#3a322e",
+          accent: "#d9744f",
+        },
         // Murafa'a product site (/murafa) — fixed palette, no dark mode
         murafa: {
           green: "#1D5A4C",
